@@ -1,0 +1,6 @@
+{
+  "name": "Haunted Realms",
+  "description": "A 3D voxel haunted maze adventure and real-time pathfinding algorithm competition featuring BFS, Dijkstra, and A*.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
