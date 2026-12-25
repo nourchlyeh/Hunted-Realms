@@ -2,7 +2,7 @@
 
 ### Explore. Survive. Outsmart the Maze.
 
-Trail Rush is an immersive 3D voxel-based maze adventure that combines survival gameplay, procedural world generation, and interactive pathfinding algorithm visualizations.
+Haunted Realms is an immersive 3D voxel-based maze adventure that combines survival gameplay, procedural world generation, and interactive pathfinding algorithm visualizations.
 
 Explore mysterious haunted labyrinths, collect magical crystals, avoid intelligent pursuing ghosts, and discover how different pathfinding algorithms solve the same maze.
 
@@ -62,7 +62,7 @@ Compare their performance through:
 ## 🛠️ Technologies
 
 | Technology | Purpose |
-|---|---|
+|------------|---------|
 | React 19 | User interface |
 | TypeScript | Application logic and type safety |
 | Three.js | 3D rendering and game engine |
@@ -121,7 +121,7 @@ http://localhost:3000
 ## 🎮 Game Modes
 
 | Mode | Description |
-|---|---|
+|------|-------------|
 | Survival Adventure | Explore the haunted maze, collect crystals, and escape the ghosts. |
 | Algorithm Arena | Compare BFS, Dijkstra, and A* in real-time. |
 | Builder Mode | Explore the voxel construction challenge and compare algorithm-generated solutions. |
@@ -146,24 +146,13 @@ These different costs create interesting situations where the shortest path is n
 
 ## 🧠 Educational Purpose
 
-Trail Rush is also designed as an interactive way to understand fundamental computer science concepts.
+Haunted REALMS is also designed as an interactive way to understand fundamental computer science concepts.
 
 Instead of simply reading about pathfinding algorithms, players can observe how they explore a maze, compare their decisions, and understand the differences between shortest-path and lowest-cost solutions.
 
 ---
 
-## 📸 Screenshots
 
-Add screenshots or GIF demonstrations of your game here.
-
-```markdown
-![Main Menu](screenshots/main-menu.png)
-![Survival Mode](screenshots/survival-mode.png)
-![Algorithm Arena](screenshots/algorithm-arena.png)
-![Builder Mode](screenshots/builder-mode.png)
-```
-
----
 
 ## 📂 Project Structure
 
@@ -218,7 +207,7 @@ Potential future enhancements include:
 
 ## 👨‍💻 Author
 
-**YOUR NAME**
+Nour ECH CHLYEH
 
 Developed as an interactive 3D game project combining game development, procedural generation, and computer science algorithms.
 
@@ -226,4 +215,4 @@ Developed as an interactive 3D game project combining game development, procedur
 
 ⭐ If you find this project interesting, consider giving it a star!
 
-**Trail Rush — Every Maze Has a Way Out.**
+**Haunted Realms — Every Maze Has a Way Out.**
